@@ -2,6 +2,8 @@
 
 KOVA / 26 is an online clothing store with a full shopping flow and an admin area.
 
+**Live demo:** https://kova-store-app.vercel.app
+
 ## What you can do
 
 **As a customer**
